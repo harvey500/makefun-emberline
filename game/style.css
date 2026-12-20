@@ -1,0 +1,21 @@
+/* Emberline page frame: a dark hangar wall around the lit canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #17100c; }
+body {
+  display: grid; place-items: center; min-height: 100vh; padding: 18px;
+  font-family: Georgia, "Times New Roman", serif; color: #f3e2c7;
+  background:
+    radial-gradient(900px 480px at 50% -10%, #4a2413 0%, transparent 60%),
+    linear-gradient(#241610, #120b07);
+}
+#stage { width: min(1280px, 100%); }
+#sky {
+  display: block; width: 100%; height: auto; border-radius: 14px;
+  border: 3px solid #6b3d1e; background: #f7b267;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 6px #2a180d;
+  cursor: crosshair;
+}
+#hint {
+  margin-top: 10px; text-align: center; font-size: 15px; letter-spacing: .02em;
+  color: #e8c99a;
+}
